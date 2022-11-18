@@ -2,7 +2,9 @@
 
 ## Requirements
 User Requirements: Experience in GIS to include: enterprise geodatabases and editing geospatial features.
-Software Requirements:  using ArcGIS, ArcCatalog, and ArcPro. 
+
+
+Software Requirements: ArcGIS, ArcCatalog, and ArcPro. 
 ### Section 1
 intro
 stuff
