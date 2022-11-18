@@ -9,7 +9,13 @@ stuff
 ## Section 2
 intro
 stuff
+
+
+![The AGC logo](https://github.com/jjjphillips/data-modeling/blob/main/AGC_Logo1.png)
+
+
 stuff
+
 ## Section 3
 intro
 stuff
@@ -20,3 +26,7 @@ stuff
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or
 additional information |
+
+
+### More Information 
+[jacqueline.t.phillips2@usace.army.mil](mailto:jacqueline.t.phillips2@usace.army.mil)
